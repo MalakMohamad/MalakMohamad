@@ -66,20 +66,24 @@ to support people living with Alzheimer's disease and their caregivers.
 - **Design and modelling:** Figma, Canva, Visual Paradigm
 
 **Recognition:** Faculty nomination for the INJAZ Al-Arab Competition
-<!-- ## Screenshots
+ ## Screenshots
 
 ### Patient Interface
  <p>
-  <img src="screenshots/patient-home.png" alt="Patient home screen" width="200">
-  <img src="screenshots/patient-medication.png" alt="Medication schedule" width="200">
-  <img src="screenshots/patient-alert.png" alt="Emergency alert" width="200">
+  <img src="https://github.com/MalakMohamad/MalakMohamad/blob/9b0f1710a31c3ea9615531b13048420d7aff3f02/PHOTO-2026-04-25-02-00-48.jpg" alt="Patient health screen" width="200">
+  <img src="https://github.com/MalakMohamad/MalakMohamad/blob/9b0f1710a31c3ea9615531b13048420d7aff3f02/PHOTO-2026-04-25-00-50-13%205.jpg" alt="Album Section for patient" width="200">
+  <img src="https://github.com/MalakMohamad/MalakMohamad/blob/9b0f1710a31c3ea9615531b13048420d7aff3f02/PHOTO-2026-04-25-00-50-13%206.jpg" alt="Patient Home Screen" width="200">
+  <img src="https://github.com/MalakMohamad/MalakMohamad/blob/9b0f1710a31c3ea9615531b13048420d7aff3f02/Untitled%203.png" alt="Patient Home Screen" width="200">
 </p>
 
 ### Caregiver Interface
 <p>
-  <img src="screenshots/caregiver-home.png" alt="Caregiver home screen" width="200">
-  <img src="screenshots/caregiver-map.png" alt="GPS tracking map" width="200">
-</p> -->
+  <img src="https://github.com/MalakMohamad/MalakMohamad/blob/9b0f1710a31c3ea9615531b13048420d7aff3f02/PHOTO-2026-04-25-01-58-22.jpg" alt="Caregiver patient health screen" width="200">
+  <img src="https://github.com/MalakMohamad/MalakMohamad/blob/9b0f1710a31c3ea9615531b13048420d7aff3f02/PHOTO-2026-04-25-00-50-13.jpg" alt="Caregiver Patient Album screen" width="200">
+ <img src="https://github.com/MalakMohamad/MalakMohamad/blob/9b0f1710a31c3ea9615531b13048420d7aff3f02/PHOTO-2026-04-25-00-50-13%204.jpg" alt="Caregiver Home screen" width="200">
+  <img src="https://github.com/MalakMohamad/MalakMohamad/blob/9b0f1710a31c3ea9615531b13048420d7aff3f02/PHOTO-2026-04-25-00-50-13%203.jpg" alt="Caregiver Set Geofence" width="200">
+   <img src="https://github.com/MalakMohamad/MalakMohamad/blob/9b0f1710a31c3ea9615531b13048420d7aff3f02/PHOTO-2026-04-25-00-50-13%202.jpg" alt="Caregiver Map Screen" width="200">
+</p> 
 
 *The source code is private, as this is an ongoing team project.*
 
