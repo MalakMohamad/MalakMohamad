@@ -85,6 +85,8 @@ to support people living with Alzheimer's disease and their caregivers.
  <img src="https://github.com/MalakMohamad/MalakMohamad/blob/9b0f1710a31c3ea9615531b13048420d7aff3f02/PHOTO-2026-04-25-00-50-13%204.jpg" alt="Caregiver Home screen" width="200">
   <img src="https://github.com/MalakMohamad/MalakMohamad/blob/9b0f1710a31c3ea9615531b13048420d7aff3f02/PHOTO-2026-04-25-00-50-13%203.jpg" alt="Caregiver Set Geofence" width="200">
    <img src="https://github.com/MalakMohamad/MalakMohamad/blob/9b0f1710a31c3ea9615531b13048420d7aff3f02/PHOTO-2026-04-25-00-50-13%202.jpg" alt="Caregiver Map Screen" width="200">
+  <img src="https://github.com/MalakMohamad/MalakMohamad/blob/559e499c9d4c5c99bb7975ec4980612c980cab4d/Untitled.png" alt="Caregiver Singup  Screen" width="200">
+  
 </p> 
 
 *The source code is private, as this is an ongoing team project.*
