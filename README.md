@@ -37,19 +37,51 @@ A beginner data analysis project exploring the Titanic dataset with Pandas.
 - Handling missing values
 - Creating features such as `FamilySize` and `IsAlone`
 - Practising data manipulation and preprocessing
+### 🧠 Memora: Alzheimer's Care Support
 
-### 🧠 Memora — Alzheimer's Care Support
+A graduation team project combining a mobile application and wearable technology
+to support people living with Alzheimer's disease and their caregivers.
 
-A graduation project combining a mobile application and wearable technology to support people living with Alzheimer's disease and their caregivers.
-
-**Key features and areas of work:**
+**Key features:**
 - Patient and caregiver interfaces
 - GPS tracking and geofencing
 - Emergency alerts and safety monitoring
 - Medication scheduling and vital-sign monitoring
-- Accessible and user-focused interface design
+- A software-based algorithmic alternative to hardware water sensors
+- Accessible, user-focused interface design
 
-The project received faculty nomination for the INJAZ Al-Arab competition.
+**My role:**
+- Developed the user interfaces for patients and caregivers
+- Proposed replacing water detection hardware with a software-based mathematical approach
+- Developed GPS tracking with land and water geofencing, using region-based data extracted from OpenStreetMap (OSM)
+- Connected the application to Firebase
+- Developed two-way communication between the watch and the application
+- Designed the medication schedule interface
+- Co-designed the application icon with my teammates
+- Created the complete UML and class diagrams
+
+**Tools:**
+- **Development:** VS Code, Firebase, Open AI 
+- **Maps and data:** OSM API, OSM datasets
+- **Design and modelling:** Figma, Canva, Visual Paradigm
+
+**Recognition:** Faculty nomination for the INJAZ Al-Arab Competition
+<!-- ## Screenshots
+
+### Patient Interface
+ <p>
+  <img src="screenshots/patient-home.png" alt="Patient home screen" width="200">
+  <img src="screenshots/patient-medication.png" alt="Medication schedule" width="200">
+  <img src="screenshots/patient-alert.png" alt="Emergency alert" width="200">
+</p>
+
+### Caregiver Interface
+<p>
+  <img src="screenshots/caregiver-home.png" alt="Caregiver home screen" width="200">
+  <img src="screenshots/caregiver-map.png" alt="GPS tracking map" width="200">
+</p> -->
+
+*The source code is private, as this is an ongoing team project.*
 
 ### 🧱 [Custom Stack Implementation](https://github.com/MalakMohamad/Stack_Custom_Implementation)
 
@@ -63,8 +95,13 @@ A collection of C# and .NET desktop application practice exercises completed dur
 - Payment method selection and event handling
 - Shopping cart calculations with student discounts
 - Restaurant order forms with item selection and takeaway fees
+- Mini Web browser
+- Calculator
+- Note Pad using file directory
+- Random Shape Generator
+- Rabbit and turtle race game
 
-**Skills practised:** C# fundamentals, .NET, Avalonia UI, XAML, conditional logic, event handling, and UI control management.
+**Skills practised:** C# fundamentals, .NET, Avalonia UI, XAML, conditional logic, file I/O handling, event handling, and UI control management.
 
 ## 📚 Current Learning Goals
 
