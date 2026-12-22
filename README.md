@@ -54,11 +54,13 @@ to support people living with Alzheimer's disease and their caregivers.
 - Developed the user interfaces for patients and caregivers
 - Proposed replacing water detection hardware with a software-based mathematical approach
 - Developed GPS tracking with land and water geofencing, using region-based data extracted from OpenStreetMap (OSM)
-- Connected the application to Firebase
 - Developed two-way communication between the watch and the application
+- Developed Album section where caregiver can upload images that patients can see using their own device 
+- Connected the application to Firebase
 - Designed the medication schedule interface
 - Co-designed the application icon with my teammates
 - Created the complete UML and class diagrams
+  
 
 **Tools:**
 - **Development:** VS Code, Firebase, Open AI 
